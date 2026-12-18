@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="ne">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>विमला गुरुङ — महिलाको नेतृत्व, समृद्धिको बाटो</title>
+<meta name="description" content="विमला गुरुङको परिचय, समाजसेवाको यात्रा, गरेका कामहरू र विकासका एजेन्डाहरू — एउटै पेजमा।" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f5f9; --surface:#ffffff; --ink:#14243e; --muted:#5b6d87; --line:#dde4ee;
+    --blue:#0b2c5c; --blue2:#123f7d; --red:#c8102e; --red-dark:#9e0c24; --gold:#c9972f; --gold-soft:#fdf3d7;
+    --chip:#eaf0f8; --shadow:0 18px 40px rgba(11,44,92,.14); --radius:20px;
+    --bottom-padding:0px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1526; --bg2:#0a1120; --surface:#152238; --ink:#edf2f9; --muted:#a3b2c8; --line:#263653;
+      --blue:#7aa7e8; --blue2:#9dbfec; --red:#ff5a74; --red-dark:#ff7d92; --gold:#e2b95a; --gold-soft:#2a2412;
+      --chip:#1c2c4a; --shadow:0 18px 40px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important; transition:none!important} }
+  body{margin:0; font-family:"Noto Sans Devanagari", system-ui, sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]),textarea,a.btn{min-height:2.25rem}
+  img{max-width:100%; display:block}
+  a{color:var(--blue2)}
+  .wrap{width:min(1160px,100% - 2.5rem); margin-inline:auto}
+  h1,h2,h3,.serif{font-family:"Noto Serif Devanagari","Noto Sans Devanagari",serif; line-height:1.25; margin:0}
+  p{margin:0}
+
+  /* Demo ribbon */
+  .ribbon{background:var(--blue); color:#fff; text-align:center; font-size:.86rem; padding:.55rem 1rem; letter-spacing:.01em}
+  @media (prefers-color-scheme: dark){ .ribbon{background:#1c2c4a; color:#dbe7fa} }
+  .ribbon strong{color:#ffd97a}
+
+  /* Nav */
+  header.nav{position:sticky; top:0; z-index:40; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(12px); border-bottom:1px solid var(--line)}
+  .nav-in{display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.7rem 0}
+  .brand{display:flex; align-items:center; gap:.65rem; font-weight:800; font-size:1.02rem; color:var(--ink); text-decoration:none}
+  .brand-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(145deg,var(--blue),var(--blue2)); display:grid; place-items:center; color:#fff; font-family:"Noto Serif Devanagari",serif; font-weight:800; flex:none}
+  @media (prefers-color-scheme: dark){ .brand-mark{background:linear-gradient(145deg,#274a80,#3a68a8)} }
+  nav.links{display:flex; gap:.25rem; flex-wrap:wrap}
+  nav.links a{color:var(--ink); text-decoration:none; font-weight:600; font-size:.93rem; padding:.45rem .8rem; border-radius:999px; display:inline-flex; align-items:center}
+  nav.links a:hover{background:var(--chip)}
+  @media (max-width:720px){ nav.links{display:none} }
+
+  /* Hero */
+  .hero{background:linear-gradient(180deg, var(--bg2), var(--bg)); border-bottom:1px solid var(--line); overflow:hidden}
+  .hero-in{padding:2.6rem 0 2.4rem; display:grid; grid-template-columns:1.08fr .92fr; gap:2.2rem; align-items:center}
+  @media (max-width:860px){ .hero-in{grid-template-columns:1fr; padding-top:2rem} }
+  .hero-text{display:grid; gap:1.05rem; justify-items:start}
+  .hero-eyebrow{display:inline-flex; align-items:center; gap:.5rem; background:var(--gold-soft); color:var(--ink); border:1px solid color-mix(in srgb, var(--gold) 45%, transparent); font-weight:700; font-size:.85rem; padding:.35rem .85rem; border-radius:999px; width:fit-content}
+  .hero h1{font-size:clamp(2.2rem,5.6vw,3.6rem); font-weight:800}
+  .hero-slogan{font-family:"Noto Serif Devanagari",serif; font-size:clamp(1.25rem,3vw,1.7rem); font-weight:700; color:var(--red); line-height:1.35}
+  .hero-sub{color:var(--muted); font-size:clamp(1rem,2.4vw,1.12rem); max-width:34rem}
+  .hero-actions{display:flex; gap:.7rem; flex-wrap:wrap}
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:.5rem; text-decoration:none; font-weight:700; padding:.65rem 1.3rem; border-radius:999px; border:1px solid transparent; cursor:pointer; font-size:.98rem; font-family:inherit}
+  .btn-red{background:var(--red); color:#fff}
+  .btn-red:hover{background:var(--red-dark)}
+  .btn-ghost{background:transparent; color:var(--ink); border-color:var(--line)}
+  .btn-ghost:hover{background:var(--chip)}
+  .hero-photo{border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); border:1px solid var(--line); background:var(--surface)}
+  .hero-photo img{width:100%; aspect-ratio:4/3.4; object-fit:cover}
+  .hero-photo figcaption{padding:.8rem 1.1rem; font-size:.85rem; color:var(--muted)}
+
+  /* Profile */
+  section{padding:3rem 0}
+  .sec-head{margin-bottom:1.6rem; max-width:44rem}
+  .sec-head h2{font-size:clamp(1.5rem,3.6vw,2.1rem); font-weight:800; margin-bottom:.4rem}
+  .sec-head p{color:var(--muted)}
+  .profile-grid{display:grid; grid-template-columns:400px 1fr; gap:2rem; align-items:start}
+  @media (max-width:860px){ .profile-grid{grid-template-columns:1fr} }
+  .portrait-card{border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); border:1px solid var(--line); background:var(--surface); position:sticky; top:86px}
+  @media (max-width:860px){ .portrait-card{position:static} }
+  .portrait-card img{width:100%; aspect-ratio:4/4.6; object-fit:cover}
+  .portrait-meta{padding:1.1rem 1.2rem 1.25rem}
+  .portrait-meta .pm-name{font-family:"Noto Serif Devanagari",serif; font-size:1.45rem; font-weight:800}
+  .portrait-meta .pm-slogan{color:var(--red); font-weight:700}
+  .portrait-meta .pm-quote{margin-top:.6rem; color:var(--muted); font-size:.97rem; border-top:1px dashed var(--line); padding-top:.7rem}
+  .photo-note{font-size:.78rem; color:var(--muted); margin-top:.55rem}
+  .bio p + p{margin-top:.8rem}
+  .bio p{color:var(--ink); font-size:1.02rem}
+  .quick-facts{display:grid; grid-template-columns:repeat(3,1fr); gap:.8rem; margin:1.4rem 0}
+  @media (max-width:560px){ .quick-facts{grid-template-columns:1fr 1fr} }
+  .fact{background:var(--bg2); border:1px solid var(--line); border-radius:14px; padding:.85rem 1rem}
+  .fact .f-num{font-family:"Noto Serif Devanagari",serif; font-size:1.5rem; font-weight:800; color:var(--blue)}
+  .fact .f-label{color:var(--muted); font-size:.86rem}
+
+  /* Timeline */
+  .timeline{list-style:none; margin:1.6rem 0 0; padding:0; position:relative}
+  .timeline::before{content:""; position:absolute; left:11px; top:6px; bottom:6px; width:2px; background:var(--line)}
+  .timeline li{position:relative; padding:0 0 1.3rem 2.4rem}
+  .timeline li::before{content:""; position:absolute; left:4px; top:5px; width:16px; height:16px; border-radius:50%; background:var(--surface); border:3px solid var(--red)}
+  .timeline .t-year{font-weight:800; color:var(--red); font-size:.92rem}
+  .timeline .t-title{font-weight:700; font-size:1.03rem}
+  .timeline .t-desc{color:var(--muted); font-size:.95rem}
+
+  /* Agenda */
+  .agenda-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+  @media (max-width:900px){ .agenda-grid{grid-template-columns:1fr 1fr} }
+  @media (max-width:560px){ .agenda-grid{grid-template-columns:1fr} }
+  .agenda-item{background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:1.2rem}
+  .agenda-item .a-ico{width:46px;height:46px;border-radius:12px;background:var(--chip); display:grid; place-items:center; margin-bottom:.7rem}
+  .agenda-item .a-ico svg{width:24px;height:24px;stroke:var(--blue)}
+  .agenda-item h3{font-size:1.06rem; font-weight:700; margin-bottom:.3rem}
+  .agenda-item p{color:var(--muted); font-size:.93rem}
+
+  /* Gallery / updates */
+  .alt{background:var(--bg2); border-block:1px solid var(--line)}
+  .gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+  @media (max-width:900px){ .gallery{grid-template-columns:1fr 1fr} }
+  @media (max-width:560px){ .gallery{grid-template-columns:1fr} }
+  .g-item{border-radius:16px; overflow:hidden; border:1px solid var(--line); background:var(--surface); cursor:pointer; padding:0; font-family:inherit; text-align:left}
+  .g-item img{width:100%; aspect-ratio:4/3; object-fit:cover}
+  .g-item span{display:block; padding:.6rem .8rem; font-weight:600; font-size:.9rem; color:var(--ink)}
+  .updates{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+  @media (max-width:900px){ .updates{grid-template-columns:1fr} }
+  .u-card{background:var(--surface); border:1px solid var(--line); border-radius:16px; overflow:hidden}
+  .u-card img{width:100%; aspect-ratio:16/9; object-fit:cover}
+  .u-body{padding:1.05rem 1.15rem 1.2rem}
+  .u-date{color:var(--red); font-weight:700; font-size:.83rem}
+  .u-card h3{font-size:1.08rem; font-weight:700; margin:.25rem 0 .35rem}
+  .u-card p{color:var(--muted); font-size:.93rem}
+
+  /* Direct contact buttons */
+  .btn-wa{background:#1fae54; color:#fff}
+  .btn-wa:hover{background:#178a42}
+  .btn-fb{background:#1877f2; color:#fff}
+  .btn-fb:hover{background:#0f66d6}
+  .btn-wa svg,.btn-fb svg{width:20px;height:20px;flex:none}
+  .social-stack{display:grid; gap:.7rem; margin-top:1rem}
+  .social-stack .btn{justify-content:flex-start; padding:.8rem 1.15rem; font-size:1rem}
+  .social-stack .btn small{display:block; font-weight:500; font-size:.8rem; opacity:.88}
+  .social-stack .btn .btn-txt{display:grid; line-height:1.3; text-align:left}
+
+  /* Floating WhatsApp */
+  .wa-float{position:fixed; right:1rem; bottom:calc(1rem + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px))); z-index:50; width:58px; height:58px; border-radius:50%; background:#25d366; display:grid; place-items:center; box-shadow:0 10px 26px rgba(0,0,0,.28); text-decoration:none}
+  .wa-float:hover{background:#1eb856}
+  .wa-float svg{width:30px; height:30px}
+
+  /* Form */
+  .contact-grid{display:grid; grid-template-columns:1fr 1.1fr; gap:2rem; align-items:start}
+  @media (max-width:860px){ .contact-grid{grid-template-columns:1fr} }
+  form{display:grid; gap:.9rem}
+  label{font-weight:600; font-size:.93rem; display:grid; gap:.35rem}
+  input,select,textarea{font:inherit; padding:.65rem .85rem; border-radius:12px; border:1px solid var(--line); background:var(--surface); color:var(--ink); width:100%}
+  textarea{min-height:96px; resize:vertical}
+  .form-out{display:none; background:var(--bg2); border:1px solid var(--line); border-radius:14px; padding:1rem 1.1rem; font-size:.95rem}
+  .form-out.show{display:block}
+  .form-out .row{display:flex; gap:.6rem; flex-wrap:wrap; margin-top:.8rem}
+  .small{font-size:.85rem; color:var(--muted)}
+
+  footer{border-top:1px solid var(--line); background:var(--bg2); padding:2rem 0 2.6rem; color:var(--muted); font-size:.92rem}
+  footer .f-grid{display:grid; gap:.4rem}
+  footer strong{color:var(--ink)}
+
+  dialog{border:1px solid var(--line); border-radius:18px; padding:0; max-width:min(680px,92vw); background:var(--surface); color:var(--ink)}
+  dialog::backdrop{background:rgba(5,12,25,.6)}
+  dialog img{width:100%; max-height:70vh; object-fit:cover; border-radius:18px 18px 0 0}
+  dialog .d-body{padding:1rem 1.2rem 1.2rem; display:flex; justify-content:space-between; align-items:center; gap:1rem}
+  .fade{animation:fade .35s ease}
+  @keyframes fade{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+</style>
+</head>
+<body>
+
+<div class="ribbon">यो <strong>नमूना प्रस्तुति</strong> हो — आधिकारिक वेबसाइट होइन। फोटोहरू अहिले जेनेरेट गरिएका हुन्, वास्तविक फोटो आएपछि बदलिनेछ। विवरणहरू पनि नमूनाका लागि राखिएका हुन्।</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="brand-mark">वि</span> विमला गुरुङ</a>
+    <nav class="links" aria-label="मुख्य खण्डहरू">
+      <a href="#profile">परिचय</a>
+      <a href="#agenda">विकासका एजेन्डा</a>
+      <a href="#gallery">ग्यालरी</a>
+      <a href="#updates">अपडेट</a>
+      <a href="#contact">सम्पर्क र गुनासो</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <span class="hero-eyebrow">परिचय · काम · विकासको सोच</span>
+        <h1>विमला गुरुङ</h1>
+        <p class="hero-slogan">“महिलाको नेतृत्व, समृद्धिको बाटो”</p>
+        <p class="hero-sub">समाजसेवा र सामुदायिक विकासमा दुई दशकदेखि सक्रिय विमला गुरुङको परिचय, उहाँले गर्नुभएका कामहरू र आगामी विकासका सोचहरू — सबै एउटै ठाउँमा।</p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="#profile">परिचय हेर्नुहोस्</a>
+          <a class="btn btn-wa" href="https://wa.me/9779800000000?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%2C%20%E0%A4%AE%20%E0%A4%B5%E0%A4%BF%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%99%E0%A4%B8%E0%A4%81%E0%A4%97%20%E0%A4%95%E0%A5%81%E0%A4%B0%E0%A4%BE%20%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%A8%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A8%E0%A5%8D%E0%A4%9B%E0%A5%81%E0%A5%A4" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.8-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>WhatsApp मा कुरा गर्नुहोस्</a>
+          <a class="btn btn-ghost" href="#agenda">विकासका एजेन्डा</a>
+        </div>
+      </div>
+      <figure class="hero-photo" style="margin:0">
+        <img src="assets/bimala.webp" alt="विमला गुरुङको नमूना फोटो, पहाडी बस्तीको पृष्ठभूमिमा">
+        <figcaption>※ यो फोटो जेनेरेट गरिएको नमूना हो। वास्तविक फोटो आएपछि यही ठाउँमा बदलिनेछ।</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- PROFILE -->
+  <section id="profile">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>परिचय</h2>
+        <p>विमला गुरुङको जीवन, अनुभव र समाजसेवाको यात्रा।</p>
+      </div>
+      <div class="profile-grid">
+        <div class="portrait-card">
+          <img src="assets/bimala.webp" alt="विमला गुरुङको नमूना फोटो, पहाडी बस्तीको पृष्ठभूमिमा मुस्कुराउँदै">
+          <div class="portrait-meta">
+            <div class="pm-name">विमला गुरुङ</div>
+            <div class="pm-slogan">“महिलाको नेतृत्व, समृद्धिको बाटो”</div>
+            <p class="pm-quote">“सेवा मेरा लागि जिम्मेवारी हो। हरेक घरमा पानी, हरेक युवाको हातमा सीप र हरेक नागरिकको मनमा भरोसा — यही मेरो संकल्प हो।”</p>
+            <p class="photo-note">※ यो फोटो जेनेरेट गरिएको नमूना हो। वास्तविक फोटो आएपछि यही ठाउँमा बदलिनेछ।</p>
+          </div>
+        </div>
+        <div>
+          <div class="bio">
+            <p>विमला गुरुङ दुई दशकदेखि महिला सशक्तीकरण, सहकारी र सामुदायिक विकासको क्षेत्रमा सक्रिय हुनुहुन्छ। गाउँका महिला समूहबाट सुरु भएको उहाँको यात्रा सहकारी नेतृत्व हुँदै समुदायको सेवासम्म पुगेको छ।</p>
+            <p>उहाँको मुख्य जोड सधैं एउटै रह्यो — निर्णय गर्ने ठाउँमा जनताको आवाज पुग्नुपर्छ। खानेपानी, स्वास्थ्य र महिला उद्यमशीलतालाई उहाँले आफ्नो कामको केन्द्रमा राख्नुभएको छ।</p>
+            <p>यो विवरण नमूनाका लागि तयार गरिएको हो। वास्तविक जीवनी र विवरण उहाँसँग पुष्टि गरेपछि यहाँ राखिनेछ।</p>
+          </div>
+          <div class="quick-facts">
+            <div class="fact"><div class="f-num" data-count="20" data-suffix=" वर्ष+">०</div><div class="f-label">सामाजिक सेवाको अनुभव</div></div>
+            <div class="fact"><div class="f-num" data-count="150" data-suffix="+">०</div><div class="f-label">महिला समूह र सहकारीसँगको सहकार्य</div></div>
+            <div class="fact"><div class="f-num" data-count="12000" data-suffix="+">०</div><div class="f-label">घरदैलोमा भेटेका नागरिक (नमूना)</div></div>
+          </div>
+          <h3 class="serif" style="font-size:1.3rem; font-weight:800; margin-top:.4rem">सेवाको यात्रा</h3>
+          <ul class="timeline">
+            <li><div class="t-year">२०६२</div><div class="t-title">महिला समूहबाट सुरुवात</div><div class="t-desc">गाउँमा महिला बचत समूह गठन गरी सामुदायिक कामको यात्रा सुरु।</div></li>
+            <li><div class="t-year">२०७०</div><div class="t-title">सहकारी नेतृत्व</div><div class="t-desc">महिला सहकारीको अध्यक्षका रूपमा सयौँ महिलालाई उद्यमसँग जोड्ने काम।</div></li>
+            <li><div class="t-year">२०७४</div><div class="t-title">समुदायको सेवामा विस्तार</div><div class="t-desc">खानेपानी, स्वास्थ्य र महिला उद्यमका कामहरू गाउँ-गाउँसम्म पुर्‍याउने अभियान।</div></li>
+            <li><div class="t-year">आज</div><div class="t-title">सेवामा निरन्तर</div><div class="t-desc">अनुभव र भरोसाका साथ समुदायको सेवामा निरन्तर सक्रिय।</div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDA -->
+  <section id="agenda" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>विकासका एजेन्डा</h2>
+        <p>यी बुँदाहरू नमूनाका लागि राखिएका हुन्। वास्तविक एजेन्डा विमला गुरुङसँग बसेर पुष्टि गरेपछि मात्र अन्तिम रूपमा राखिन्छ।</p>
+      </div>
+      <div class="agenda-grid">
+        <div class="agenda-item"><div class="a-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.2 6 7.6 6 10.5A6 6 0 0 1 6 13.5C6 10.6 8.5 7.2 12 3z"/></svg></div><h3>एक घर, एक धारा</h3><p>पाँच वर्षभित्र हरेक घरमा स्वच्छ खानेपानी पुर्‍याउने स्पष्ट कार्ययोजना।</p></div>
+        <div class="agenda-item"><div class="a-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M12 12v9M8.5 17.5h7"/></svg></div><h3>महिला उद्यमशीलता</h3><p>सीप तालिम, बीउ पुँजी र बजार पहुँचसहित महिला उद्यमीलाई अगाडि बढाउने।</p></div>
+        <div class="agenda-item"><div class="a-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg></div><h3>गाउँमै स्वास्थ्य सेवा</h3><p>स्वास्थ्य चौकी सुदृढीकरण, नियमित घुम्ती शिविर र मातृ-शिशु सेवामा जोड।</p></div>
+        <div class="agenda-item"><div class="a-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg></div><h3>गुणस्तरीय शिक्षा</h3><p>विद्यालयमा शिक्षक, पुस्तकालय र डिजिटल सिकाइको व्यवस्था।</p></div>
+        <div class="agenda-item"><div class="a-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21L10 3M19 21L14 3M12 6v2M12 11v2M12 16v2"/></svg></div><h3>बाटो र पूर्वाधार</h3><p>टोल जोड्ने बाटो, ढल र बत्तीको योजनाबद्ध विकास, पारदर्शी ठेक्का प्रणाली।</p></div>
+        <div class="agenda-item"><div class="a-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>सुशासन र पारदर्शिता</h3><p>हरेक योजनाको खर्च सार्वजनिक, नियमित सार्वजनिक सुनुवाइ र जवाफदेहिता।</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>झलकहरू</h2>
+        <p>समुदायसँगको भेटघाट र विकासका कामहरू — फोटोमा थिचेर ठूलो हेर्नुहोस्।</p>
+      </div>
+      <div class="gallery">
+        <button type="button" class="g-item" onclick="openPhoto(this)"><img src="assets/community.webp" alt="गाउँमा समुदाय बैठकमा छलफल गर्दै स्थानीय बासिन्दा"><span>समुदाय बैठक — कोशी प्रदेश</span></button>
+        <button type="button" class="g-item" onclick="openPhoto(this)"><img src="assets/water.webp" alt="स्वच्छ खानेपानी आयोजनाको धारामा पानी भर्दै महिला र बालबालिका"><span>स्वच्छ खानेपानी आयोजना</span></button>
+        <button type="button" class="g-item" onclick="openPhoto(this)"><img src="assets/bimala.webp" alt="विमला गुरुङको नमूना फोटो, पहाडी बस्ती पृष्ठभूमिमा"><span>विमला गुरुङ — नमूना फोटो</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPDATES -->
+  <section id="updates" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>ताजा अपडेट र लेखहरू</h2>
+        <p>ब्लग खण्डले भेटघाट, काम र विचारलाई अभिलेखका रूपमा राख्छ — फेसबुकमा सेयर गर्न र Google मा भेटिन दुवैका लागि।</p>
+      </div>
+      <div class="updates">
+        <article class="u-card">
+          <img src="assets/community.webp" alt="समुदाय बैठकको दृश्य">
+          <div class="u-body">
+            <div class="u-date">नमूना लेख</div>
+            <h3>टोल-टोलमा पुगेर सुन्यौँ जनताका कुरा</h3>
+            <p>घरदैलो र समुदाय बैठकबाट आएका सुझावहरूलाई एजेन्डामा कसरी समेट्ने भन्नेबारेको लेख यहाँ राखिन्छ।</p>
+          </div>
+        </article>
+        <article class="u-card">
+          <img src="assets/water.webp" alt="खानेपानी आयोजनाको दृश्य">
+          <div class="u-body">
+            <div class="u-date">नमूना लेख</div>
+            <h3>एक घर, एक धारा — खानेपानीको योजना</h3>
+            <p>खानेपानी र सिँचाइलाई पहिलो प्राथमिकतामा राख्नुको कारण र कार्ययोजनाको विवरण यहाँ राखिन्छ।</p>
+          </div>
+        </article>
+        <article class="u-card">
+          <img src="assets/bimala.webp" alt="विमला गुरुङको नमूना फोटो">
+          <div class="u-body">
+            <div class="u-date">नमूना लेख</div>
+            <h3>युवा र महिलाका लागि के छ योजनामा?</h3>
+            <p>रोजगारी, सीप तालिम र महिला उद्यमशीलताबारे विमला गुरुङको धारणा र प्रतिबद्धता यहाँ राखिन्छ।</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & GRIEVANCE -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>सम्पर्क र आफ्नो गुनासो राख्नुहोस्</h2>
+        <p>सिधै कुरा गर्न चाहनुहुन्छ भने WhatsApp वा फेसबुक पेजबाट सम्पर्क गर्नुहोस्। आफ्नो गुनासो, सुझाव वा समस्या छ भने तलको फारममा लेख्नुहोस् — सन्देश तयार भएपछि WhatsApp बाटै पठाउन सकिन्छ।</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <h3 class="serif" style="font-size:1.2rem; font-weight:800; margin-bottom:.5rem">सिधै सम्पर्क गर्नुहोस्</h3>
+          <p style="color:var(--muted)">बटनमा थिच्नेबित्तिकै सम्बन्धित माध्यममा पुगिन्छ — नम्बर खोजिरहनु पर्दैन।</p>
+          <div class="social-stack">
+            <a class="btn btn-wa" href="https://wa.me/9779800000000?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%2C%20%E0%A4%AE%20%E0%A4%B5%E0%A4%BF%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%99%E0%A4%B8%E0%A4%81%E0%A4%97%20%E0%A4%95%E0%A5%81%E0%A4%B0%E0%A4%BE%20%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%A8%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A8%E0%A5%8D%E0%A4%9B%E0%A5%81%E0%A5%A4" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.8-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
+              <span class="btn-txt">WhatsApp बाट सम्पर्क गर्नुहोस्<small>थिच्नेबित्तिकै WhatsApp च्याट खुल्छ</small></span>
+            </a>
+            <a class="btn btn-fb" href="https://www.facebook.com/bimalagurung" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg>
+              <span class="btn-txt">फेसबुक पेजबाट सम्पर्क गर्नुहोस्<small>आधिकारिक फेसबुक पेजमा पुगिन्छ</small></span>
+            </a>
+          </div>
+          <p class="small" style="margin-top:.9rem">※ माथिका WhatsApp नम्बर र फेसबुक पेजका लिङ्क अहिले नमूनाका हुन् — वास्तविक नम्बर र पेजको लिङ्क आएपछि यही ठाउँमा बदलिनेछ।</p>
+        </div>
+        <div>
+          <h3 class="serif" style="font-size:1.2rem; font-weight:800; margin-bottom:.7rem">आफ्नो गुनासो / सुझाव लेख्नुहोस्</h3>
+          <form id="volForm">
+            <label>तपाईंको नाम
+              <input type="text" id="fName" required placeholder="जस्तै: राम बहादुर …">
+            </label>
+            <label>मोबाइल नम्बर
+              <input type="tel" id="fPhone" required placeholder="98XXXXXXXX">
+            </label>
+            <label>विषय छान्नुहोस्
+              <select id="fType">
+                <option value="गुनासो">गुनासो</option>
+                <option value="सुझाव">सुझाव</option>
+                <option value="समस्या / माग">समस्या / माग</option>
+                <option value="स्वयंसेवकका रूपमा जोडिने">स्वयंसेवकका रूपमा जोडिने</option>
+              </select>
+            </label>
+            <label>तपाईंको गुनासो वा सुझाव
+              <textarea id="fMsg" required placeholder="आफ्नो कुरा स्पष्टसँग लेख्नुहोस्…"></textarea>
+            </label>
+            <button type="submit" class="btn btn-red" style="width:fit-content">सन्देश तयार गर्नुहोस्</button>
+          </form>
+          <div class="form-out" id="formOut" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap f-grid">
+    <p><strong>विमला गुरुङ</strong> — “महिलाको नेतृत्व, समृद्धिको बाटो”</p>
+    <p>सम्पर्क: <a href="https://wa.me/9779800000000" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.facebook.com/bimalagurung" target="_blank" rel="noopener">फेसबुक पेज</a></p>
+    <p>यो पेज नमूना प्रस्तुति मात्र हो, आधिकारिक वेबसाइट होइन। यसमा प्रयोग भएका फोटोहरू जेनेरेट गरिएका हुन् र विवरणहरू नमूनाका लागि राखिएका हुन् — वास्तविक फोटो र पुष्टि भएका विवरण आएपछि बदलिनेछ।</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/9779800000000?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%2C%20%E0%A4%AE%20%E0%A4%B5%E0%A4%BF%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%99%E0%A4%B8%E0%A4%81%E0%A4%97%20%E0%A4%95%E0%A5%81%E0%A4%B0%E0%A4%BE%20%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%A8%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%A8%E0%A5%8D%E0%A4%9B%E0%A5%81%E0%A5%A4" target="_blank" rel="noopener" aria-label="WhatsApp बाट सम्पर्क गर्नुहोस्">
+  <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.8-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
+</a>
+
+<dialog id="photoDialog" aria-label="फोटो ठूलो दृश्य">
+  <img id="dImg" src="assets/community.webp" alt="समुदाय बैठकको दृश्य">
+  <div class="d-body">
+    <strong id="dCap"></strong>
+    <button type="button" class="btn btn-ghost" onclick="document.getElementById('photoDialog').close()">बन्द गर्नुहोस्</button>
+  </div>
+</dialog>
+
+<script>
+function toNepaliNum(n){
+  var digits = "०१२३४५६७८९";
+  return String(n).replace(/[0-9]/g, function(d){ return digits[+d]; });
+}
+
+function animateCounters(){
+  var els = document.querySelectorAll('.f-num[data-count]');
+  els.forEach(function(el){
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    var suffix = el.getAttribute('data-suffix') || "";
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      el.textContent = toNepaliNum(target.toLocaleString('en-IN')) + suffix;
+      return;
+    }
+    var start = null;
+    function step(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / 900, 1);
+      el.textContent = toNepaliNum(Math.round(target * p).toLocaleString('en-IN')) + (p === 1 ? suffix : "");
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  });
+}
+
+function openPhoto(btn){
+  var img = btn.querySelector('img');
+  var cap = btn.querySelector('span').textContent;
+  var d = document.getElementById('photoDialog');
+  document.getElementById('dImg').src = img.src;
+  document.getElementById('dImg').alt = img.alt;
+  document.getElementById('dCap').textContent = cap;
+  if (typeof d.showModal === 'function') d.showModal();
+}
+
+document.getElementById('volForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name = document.getElementById('fName').value.trim();
+  var phone = document.getElementById('fPhone').value.trim();
+  var type = document.getElementById('fType').value;
+  var msg = document.getElementById('fMsg').value.trim();
+  var text = "नमस्कार, म " + name + "।\nविषय: " + type + "\nसम्पर्क: " + phone + "\nसन्देश: " + msg;
+  var out = document.getElementById('formOut');
+  out.classList.add('show');
+  out.innerHTML = "<strong>तपाईंको सन्देश तयार भयो:</strong><br>" + text.replace(/\n/g, "<br>") +
+    '<div class="row">' +
+    '<a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/9779800000000?text=' + encodeURIComponent(text) + '">WhatsApp बाट पठाउनुहोस्</a>' +
+    '<a class="btn btn-fb" target="_blank" rel="noopener" href="https://www.facebook.com/bimalagurung">फेसबुक पेजमा जानुहोस्</a>' +
+    '<button type="button" class="btn btn-ghost" id="copyBtn">सन्देश कपी गर्नुहोस्</button>' +
+    '</div><p class="small" style="margin-top:.6rem">यो डेमोमा सन्देश कतै सेभ हुँदैन — WhatsApp वा कपी गरेर आफैँ पठाउनुहोस्।</p>';
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var b = this;
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(text).then(function(){ b.textContent = "कपी भयो ✓"; });
+    }
+  });
+  out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+});
+
+animateCounters();
+</script>
+</body>
+</html>
